@@ -1,0 +1,48 @@
+{
+  "info": {
+    "_postman_id": "a3aacd2f-0aa1-4f64-8b64-0908c0be74db",
+    "name": "ae-1473-jean-mora",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "54540741",
+    "_collection_link": "https://go.postman.co/collection/54540741-a3aacd2f-0aa1-4f64-8b64-0908c0be74db?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Request de post",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"title\": \"  el principito  \",\n    \"author\": \"antoine de saint-exupery\",\n    \"priceUsd\": 10.0\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8787/api/books",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8787",
+          "path": [
+            "api",
+            "books"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
